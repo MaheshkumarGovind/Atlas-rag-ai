@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # Atlas Enterprise AI
@@ -422,3 +423,6 @@ Issues and pull requests are welcome where enabled. For substantial changes, des
 **Atlas Enterprise AI** — Practical enterprise RAG engineering, from local development to AWS CI/CD.
 
 </div>
+=======
+# Atlas-rag-ai
+>>>>>>> 7a75c3241403a2b1efeebebe8fdf35b94ed71325
